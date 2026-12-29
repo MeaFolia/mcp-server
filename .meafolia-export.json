@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "repository": "MeaFolia/mcp-server",
+  "sha256": {
+    "README.md": "60269456a32ad4b34771ec40bc81a42c5865c2917cbd6c12a65cf97bdd4fda68",
+    "expected.json": "db457332ac467ed4f1e2e0cc001310020281558ecee5eeed2a6ba36459505f82",
+    "find_slots.py": "4514d32fa2f54b17c64e9a102e9e85324d16a219efcaac656672011f9aff2a55",
+    "request.json": "5ee123e4f27074a6c17625f19ccb979dc7f1a51dc1ca23eb0b4a591f22fd3d39",
+    "server.py": "18c8344810313b4ca7bc2c9e35ae2efac38135eceffb3fc6cb14df9754692d5d"
+  }
+}
