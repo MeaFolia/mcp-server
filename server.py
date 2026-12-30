@@ -37,7 +37,7 @@ def serve():
                 result["error"] = {"code": -32602, "message": "Invalid params"}
             elif method == "initialize" and state == "new":
                 result["result"] = {"protocolVersion": VERSION, "capabilities": {"tools": {}},
-                                    "serverInfo": {"name": "meafolia-local", "version": "0.1.0-preview.3"}}
+                                    "serverInfo": {"name": "meafolia-local", "version": "0.1.1"}}
                 state = "waiting"
             elif method == "ping":
                 result["result"] = {}

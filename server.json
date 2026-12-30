@@ -3,7 +3,7 @@
   "name": "com.meafolia/scheduling",
   "title": "MeaFolia Anonymous Scheduling",
   "description": "Find the earliest common UTC slot for 2-8 anonymous windows. Zero fees, no bookings or PII.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://meafolia.com/developers",
   "repository": {
     "url": "https://github.com/MeaFolia/mcp-server",
