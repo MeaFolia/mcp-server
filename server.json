@@ -3,7 +3,7 @@
   "name": "com.meafolia/scheduling",
   "title": "MeaFolia Anonymous Scheduling",
   "description": "Find the earliest common UTC meeting slot for 2-8 anonymous minute intervals. Zero fees, no accounts, no bookings or calendar access.",
-  "version": "0.1.0-preview.4",
+  "version": "0.1.0",
   "websiteUrl": "https://meafolia.com/developers",
   "repository": {
     "url": "https://github.com/MeaFolia/mcp-server",

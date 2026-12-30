@@ -18,7 +18,7 @@ def check():
     def call(idx, body):
         return message(idx, "tools/call", {"name": "find_common_slot", "arguments": body})
     messages = [message(1, "initialize", {"protocolVersion": "2025-11-25", "capabilities": {},
-                "clientInfo": {"name": "meafolia-check", "version": "0.1.0-preview.4"}}),
+                "clientInfo": {"name": "meafolia-check", "version": "0.1.0"}}),
                 message(None, "notifications/initialized", {}), message(2, "tools/list", {}),
                 call(3, sample), call(4, dict(sample, duration_minutes=61)), call(5, dict(sample, extra=True))]
     proc = subprocess.run([sys.executable, "-B", str(HERE / "server.py")], cwd=HERE,
